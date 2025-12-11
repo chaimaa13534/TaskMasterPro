@@ -10,7 +10,7 @@ export default function LoginScreen() {
   const handleLogin = () => {
     const success = login(email, password);
     if (success) {
-      // La navigation sera gérée dans App.js grâce au contexte
+      
     } else {
       Alert.alert('Erreur', 'Email ou mot de passe incorrect');
     }

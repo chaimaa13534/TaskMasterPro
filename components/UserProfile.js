@@ -5,7 +5,7 @@ export default function UserProfile({ user }) {
   return (
     <View style={styles.container}>
       <Image
-        source={{ uri: 'https://i.pravatar.cc/150?u=' + user.id }} // Avatar générique basé sur l'ID
+        source={{ uri: 'https://i.pravatar.cc/150?u=' + user.id }} 
         style={styles.avatar}
       />
       <Text style={styles.name}>{user.name}</Text>

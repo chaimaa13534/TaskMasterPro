@@ -7,7 +7,7 @@ export default function ProfileScreen() {
   const { user } = useAuth();
 
   if (!user) {
-    return null; // Ou un écran de chargement
+    return null; 
   }
 
   return (

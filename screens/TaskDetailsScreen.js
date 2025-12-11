@@ -9,7 +9,7 @@ export default function TaskDetailsScreen({ route }) {
       <Text style={styles.title}>Détails de la Tâche</Text>
       <Text style={styles.info}>ID de la Tâche: {taskId}</Text>
       <Text style={styles.info}>ID de l'Utilisateur: {userId}</Text>
-      {/* Ici, vous pourriez chercher la tâche complète dans une base de données ou un état global */}
+      
     </View>
   );
 }

@@ -3,7 +3,7 @@ import { View, FlatList, StyleSheet } from 'react-native';
 import { useAuth } from '../context/AuthContext';
 import TaskCard from '../components/TaskCard';
 
-// Données simulées
+
 const MOCK_TASKS = [
   { id: 1, title: 'Faire les courses', description: 'Lait, Pain, Fromage' },
   { id: 2, title: 'Appeler le médecin', description: 'Rendez-vous pour next week' },

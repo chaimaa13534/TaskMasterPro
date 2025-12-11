@@ -14,7 +14,7 @@ import ProfileScreen from './screens/ProfileScreen';
 const Stack = createNativeStackNavigator();
 const Tab = createBottomTabNavigator();
 
-// Composant pour la navigation principale (après connexion)
+
 function MainAppNavigator() {
   return (
     <Tab.Navigator
@@ -39,7 +39,7 @@ function MainAppNavigator() {
   );
 }
 
-// Stack Navigator pour les tâches (liste + détails)
+
 function TasksStackNavigator() {
   return (
     <Stack.Navigator>
@@ -49,7 +49,7 @@ function TasksStackNavigator() {
   );
 }
 
-// Composant qui gère quelle navigation afficher
+
 function AppNavigator() {
   const { user } = useAuth();
 
@@ -60,7 +60,7 @@ function AppNavigator() {
   );
 }
 
-// Composant principal de l'application
+
 export default function App() {
   return (
     <AuthProvider>
